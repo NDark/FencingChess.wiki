@@ -2,8 +2,8 @@ Welcome to the FencingChess wiki!
 
 # Screenshot
 
-![http://imgur.com/mQnIsdm](http://imgur.com/mQnIsdm)
 ![acknowlege](http://i.imgur.com/mQnIsdm.png)
+![screenshot](http://i.imgur.com/KU15eBz.jpg)
 
 # Download 
 
