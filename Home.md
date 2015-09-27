@@ -3,6 +3,7 @@ Welcome to the FencingChess wiki!
 # Screenshot
 
 ![http://imgur.com/mQnIsdm](http://imgur.com/mQnIsdm)
+![acknowlege](http://imgur.com/mQnIsdm)
 
 # Download 
 
