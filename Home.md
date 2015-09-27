@@ -1,5 +1,9 @@
 Welcome to the FencingChess wiki!
 
+# Screenshot
+
+http://imgur.com/mQnIsdm
+
 # Download 
 
 1. iOS: (have to connect to develop device)
